@@ -2,7 +2,7 @@
 
 Can a recognizer distinguish `⌀8 mm` from `ø8 mm`, preserve the sign in `−0.08`, and keep both decimal points in `50.00±0.02`? This small CPU experiment compares [OpenOCRv2-CTC](https://huggingface.co/Yesianrohn/OpenOCRv2) with [RapidOCR](https://github.com/RapidAI/RapidOCR) running PP-OCRv6 Medium. It was built for [RapidOCR #805](https://github.com/RapidAI/RapidOCR/issues/805).
 
-A [PaddleOCR-VL-1.5 export experiment](PADDLE.md) uses windows from this same sheet to compare image features at multiple resolutions in PyTorch and ONNX Runtime. The recognition scores below cover only the two line recognizers.
+Two related experiments use the same sheet for [PaddleOCR-VL-1.5 vision features](PADDLE.md) and [end-to-end ONNX generation](SPLIT.md). The latter checks all 92 generated token IDs against PyTorch across nine inputs. The recognition scores below cover only the two line recognizers.
 
 ## Results
 
