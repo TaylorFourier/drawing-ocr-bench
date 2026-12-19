@@ -2,6 +2,8 @@
 
 Can a recognizer distinguish `⌀8 mm` from `ø8 mm`, preserve the sign in `−0.08`, and keep both decimal points in `50.00±0.02`? This small CPU experiment compares [OpenOCRv2-CTC](https://huggingface.co/Yesianrohn/OpenOCRv2) with [RapidOCR](https://github.com/RapidAI/RapidOCR) running PP-OCRv6 Medium. It was built for [RapidOCR #805](https://github.com/RapidAI/RapidOCR/issues/805).
 
+A [PaddleOCR-VL-1.5 export experiment](PADDLE.md) uses windows from this same sheet to compare image features at multiple resolutions in PyTorch and ONNX Runtime. The recognition scores below cover only the two line recognizers.
+
 ## Results
 
 The models agreed on **which lines were exactly right** for 179 of 180 inputs. Both got 143 lines right and both missed 36. The one extra OpenOCRv2 match was a small monospace `25 μm` that PP-OCRv6 read as `25 m`.
