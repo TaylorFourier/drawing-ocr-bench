@@ -1,0 +1,181 @@
+id,category,font,style,text,x,y,width,height,sha256
+dimension-01-DejaVuSans-regular,dimension,DejaVuSans,regular,125,4,4,72,35,7cb1ff8821142f293c7a99a9ef3a7e5d0a981173808cfeff5c89dbf671f3a1d4
+dimension-01-DejaVuSans-small,dimension,DejaVuSans,small,125,214,4,33,16,7d3355ad55295f587a4544ac06649819542dc5411ef3d5e1d99d2e3654c30e8b
+dimension-01-DejaVuSans-faint,dimension,DejaVuSans,faint,125,424,4,72,35,ea2014cc3a717a0e71c82ca7138e27d359510bcaf189de7159f2461c445f5bf0
+dimension-02-DejaVuSans-regular,dimension,DejaVuSans,regular,48,4,54,52,35,8a804516f07c5bdd4207e77f90664adcfca52c273cd2777813eb429466dcb74f
+dimension-02-DejaVuSans-small,dimension,DejaVuSans,small,48,214,54,24,16,a0b2d40ac2a4af20af196211d4b83cbf8bba5c1e5a239a3cdc51adadd4f6120e
+dimension-02-DejaVuSans-faint,dimension,DejaVuSans,faint,48,424,54,52,35,cee033b67be56e3c3e24cd008bca99e84be76f4a44c851cb00ab962d45b63772
+dimension-03-DejaVuSans-regular,dimension,DejaVuSans,regular,3200,4,104,92,35,9858563a3cbe6cab4dbe069fd24b5a8f7504fc0232bdfba5b1b65466f383dda8
+dimension-03-DejaVuSans-small,dimension,DejaVuSans,small,3200,214,104,42,16,824f086c12a744b9180750073b8a5342a673cbe596735324566b2561a37924f2
+dimension-03-DejaVuSans-faint,dimension,DejaVuSans,faint,3200,424,104,92,35,0f3c0cce40061c9ced2099cd40ea9b474c5afc0f02bba5a2df9fb374661bd563
+dimension-04-DejaVuSans-regular,dimension,DejaVuSans,regular,16.5,4,154,82,35,efcc6d866e87064e739b84d256abc4703345cf512ba1978b48b7df36c3419f56
+dimension-04-DejaVuSans-small,dimension,DejaVuSans,small,16.5,214,154,37,16,3ab480bc7d4e7ca4feb659806839f118ba0ffc70700ad17febc4979360ffc78d
+dimension-04-DejaVuSans-faint,dimension,DejaVuSans,faint,16.5,424,154,82,35,61ec4c5da4bf54ed505ad182f6effd1428aadb35a2761423e5655f24366302bd
+dimension-05-DejaVuSans-regular,dimension,DejaVuSans,regular,75.00,4,204,102,35,7bd6ef52bc619ab1e277990d7cc85212ce700df3812ef681b0920716da424ca8
+dimension-05-DejaVuSans-small,dimension,DejaVuSans,small,75.00,214,204,46,16,3c9d97c16a708edce54565acbe219ce5e5bb01883dc67c09bdd32bd18ea3399f
+dimension-05-DejaVuSans-faint,dimension,DejaVuSans,faint,75.00,424,204,102,35,f4de073a45741de6e962ca862f323ba1bfe1f2eb5edf59f24aff1d62af227296
+dimension-06-DejaVuSans-regular,dimension,DejaVuSans,regular,0.75,4,254,82,35,d888825369097ae974e82b70efbf3b40d5023bfa3b5e341e8421f612ff62bc3f
+dimension-06-DejaVuSans-small,dimension,DejaVuSans,small,0.75,214,254,37,16,0fb8bd5073fa3a4976613306b7fdd56cc9634b16c7d898f42aca38dc12bbee70
+dimension-06-DejaVuSans-faint,dimension,DejaVuSans,faint,0.75,424,254,82,35,0a90be2ff4e1fbb9ee1a4cef4cbe7663856b09116603805952d65d344c46a1f4
+dimension-07-DejaVuSans-regular,dimension,DejaVuSans,regular,12.50,4,304,102,35,086deddd717c3cd5640ab8a3c0fe5eb4b52f26001a5bf0f7d0bf0d8abacc78a8
+dimension-07-DejaVuSans-small,dimension,DejaVuSans,small,12.50,214,304,46,16,81efe0d809ef4ebc1a7fc58e97fc24c8874e3ef81d11b17d74788e96ba771262
+dimension-07-DejaVuSans-faint,dimension,DejaVuSans,faint,12.50,424,304,102,35,4981521c51d722acd1ada877b464feea0931b05419e7b8007793c6c5f0793eb5
+dimension-08-DejaVuSans-regular,dimension,DejaVuSans,regular,100.2,4,354,102,35,1aaf90588476b4b430395be6fd6b470fff31d59d081e561e7145095370879526
+dimension-08-DejaVuSans-small,dimension,DejaVuSans,small,100.2,214,354,46,16,b2a2df67a981b52d6428d680472a50eb1482d4525125ddc90f159ee743eb76c5
+dimension-08-DejaVuSans-faint,dimension,DejaVuSans,faint,100.2,424,354,102,35,1b15d74ce1c6d0897e9bc7c880fec50802022dc2927c410e59930ca6f843dd18
+dimension-09-DejaVuSans-regular,dimension,DejaVuSans,regular,8.05,4,404,82,35,5ca7447c885869ae1a74673de4290f2c7e747105e55106b097f6a675ef2336cc
+dimension-09-DejaVuSans-small,dimension,DejaVuSans,small,8.05,214,404,37,16,3848d63d3c69377518459fe86f287da60d0689a7668275962ed0a1b1e116a63a
+dimension-09-DejaVuSans-faint,dimension,DejaVuSans,faint,8.05,424,404,82,35,b2ae36907c3d22e9c516c33b6e86f7f70695d9dea32d0c4a7f3619e1be8244b8
+dimension-10-DejaVuSans-regular,dimension,DejaVuSans,regular,2.500,4,454,102,35,29d7a9e5b23ff1cc32f07cf0fc9fbf1d2f9440e0429e7f47a5c5a603e212c03a
+dimension-10-DejaVuSans-small,dimension,DejaVuSans,small,2.500,214,454,46,16,58f1ab3766f7d24a86522348cc8320e4f82f1a5ffc1829c97a228c8ce95aa127
+dimension-10-DejaVuSans-faint,dimension,DejaVuSans,faint,2.500,424,454,102,35,faed897af751f92fee941e6c31f9775b80fc1b93361bece678be63da97b02f23
+tolerance-01-DejaVuSans-regular,tolerance,DejaVuSans,regular,±0.05,4,504,109,35,330155e5590dca9a39b7622f0beafc56bea39f211be393140fc2e7487ffff46c
+tolerance-01-DejaVuSans-small,tolerance,DejaVuSans,small,±0.05,214,504,49,16,2ae7eaf126bca64452f7146ae326508f35a4c6caa3380dd9d3bfa302354c1674
+tolerance-01-DejaVuSans-faint,tolerance,DejaVuSans,faint,±0.05,424,504,109,35,90d47d0cb6ce11f1b12b7b3c086ae54d35f1668871bf7074458280fad43a71e8
+tolerance-02-DejaVuSans-regular,tolerance,DejaVuSans,regular,±0.1,4,554,89,35,fb0dd960d5d6a969ead7d6c8d53cf5058e19a68b48e745f3f1b3605966ddedcd
+tolerance-02-DejaVuSans-small,tolerance,DejaVuSans,small,±0.1,214,554,40,16,d2f65157ac9ba20d56480eed57167f4f2c83eed5b6d4f3a30eea252f839897c8
+tolerance-02-DejaVuSans-faint,tolerance,DejaVuSans,faint,±0.1,424,554,89,35,d0043f5dd23e58e42e977f79a382170f11009e890bbd444369d38c6c3fc943ad
+tolerance-03-DejaVuSans-regular,tolerance,DejaVuSans,regular,±0.005,4,604,129,35,d879cea8888bef8bdd56335d98018a0b3d3edd64ae7450569361f880683fb354
+tolerance-03-DejaVuSans-small,tolerance,DejaVuSans,small,±0.005,214,604,58,16,b795c718f3ddd7b7f871cb8418fd0f145a578402b4945435dc1073b0d0210586
+tolerance-03-DejaVuSans-faint,tolerance,DejaVuSans,faint,±0.005,424,604,129,35,56e3e7265731b2b10ae74e8a983d7b9ef99544452967283c5f0c207f3b90d8ea
+tolerance-04-DejaVuSans-regular,tolerance,DejaVuSans,regular,25±0.2,4,654,129,35,ff14e6d4593a79042b05a72d5cf01230135bc53a2855a2d6aa2260c75318b082
+tolerance-04-DejaVuSans-small,tolerance,DejaVuSans,small,25±0.2,214,654,58,16,d335d75ca04d8ce07572d05f81d9b4571b74be26483552547e9ef3691459aaf2
+tolerance-04-DejaVuSans-faint,tolerance,DejaVuSans,faint,25±0.2,424,654,129,35,2880407c972f470d50dc61f37cc450fa3c34986523d7593a5c430a9a650bd740
+tolerance-05-DejaVuSans-regular,tolerance,DejaVuSans,regular,8.0±0.1,4,704,139,35,7c6c58aa61cdff491794d71d07535e2ea829a2d85c80d4749101c9476125ab05
+tolerance-05-DejaVuSans-small,tolerance,DejaVuSans,small,8.0±0.1,214,704,62,16,141b6bb33d51e186bd2fe49d70f06d28ec32b293229ee408fa7a21f630480faf
+tolerance-05-DejaVuSans-faint,tolerance,DejaVuSans,faint,8.0±0.1,424,704,139,35,b93045d9c1a681dafd95ce6a1713003755816ca57cd00439abe2f4c72b49e41d
+tolerance-06-DejaVuSans-regular,tolerance,DejaVuSans,regular,50.00±0.02,4,754,199,35,bfb5b726ba31f0b565d32a229daaae6791ab1796e68f3891ef06a3986ba75325
+tolerance-06-DejaVuSans-small,tolerance,DejaVuSans,small,50.00±0.02,214,754,89,16,ddfc1fabf0be514f29e0cfde098825f8e5057a07bf4f28d034a56f6eb3a52491
+tolerance-06-DejaVuSans-faint,tolerance,DejaVuSans,faint,50.00±0.02,424,754,199,35,244ba6cd7afba44ad9b0d7979518a4a68e0bc8353409ae2e231f6215b1f6f4d7
+tolerance-07-DejaVuSans-regular,tolerance,DejaVuSans,regular,+0.10,4,804,109,35,057e2e87a189e7513f7db9df9ca451e985e5bcbe60b150fd27186d9ed3c84d0f
+tolerance-07-DejaVuSans-small,tolerance,DejaVuSans,small,+0.10,214,804,49,16,64bbe572e765e622b77dc3748b1eaf5d40151bfb8511a595e829329ad06c2964
+tolerance-07-DejaVuSans-faint,tolerance,DejaVuSans,faint,+0.10,424,804,109,35,742f85f4b21f1faa37d709472d7f8158d073c840d2979ef8b8588f8f2819cb79
+tolerance-08-DejaVuSans-regular,tolerance,DejaVuSans,regular,−0.08,4,854,109,35,c9f8db86cbdd2d062b1081a54421c7e4be5934037e58827a8e7efc1676e42638
+tolerance-08-DejaVuSans-small,tolerance,DejaVuSans,small,−0.08,214,854,49,16,45e7a902636cdcda16cd299f716b6725eb50d9ae9f2fa6d8661e368dde4c8978
+tolerance-08-DejaVuSans-faint,tolerance,DejaVuSans,faint,−0.08,424,854,109,35,2f83614acc0e72b95de219637c0a569aeb510e80ddcb3e49f2fd04108ec99229
+tolerance-09-DejaVuSans-regular,tolerance,DejaVuSans,regular,90°±1°,4,904,131,35,d730e66cd4f938ce9a3baceb7e89be65665c813ee5deab43d1adec539c6fd924
+tolerance-09-DejaVuSans-small,tolerance,DejaVuSans,small,90°±1°,214,904,59,16,1a0dd377137a29064e25a6e6712fdd1a57e7c99fe2bf4dd768c6177557d112a2
+tolerance-09-DejaVuSans-faint,tolerance,DejaVuSans,faint,90°±1°,424,904,131,35,cedd9a0f4cb9cc41b3c50760e1d27daf2834e0a016822e55e10ae5e02da946d1
+tolerance-10-DejaVuSans-regular,tolerance,DejaVuSans,regular,12±0.5,4,954,129,35,81a7ba77b5771ea7526bd053e96e0b0d0d841fee249f9ca286cb5941757936d8
+tolerance-10-DejaVuSans-small,tolerance,DejaVuSans,small,12±0.5,214,954,58,16,cfcccf90851f7c44054ae0776f5facaf22e88b695d913617a57186b58e290d72
+tolerance-10-DejaVuSans-faint,tolerance,DejaVuSans,faint,12±0.5,424,954,129,35,8e6a8167dd6136e8d58438b5c9c4cdd48bc724283ff53ae9b34965d51b476c49
+units-01-DejaVuSans-regular,units,DejaVuSans,regular,⌀8 mm,4,1004,123,36,613414536eead3b88d0a75bc7b92793e1bcc3a0c0628326a57d2f5bfbef34440
+units-01-DejaVuSans-small,units,DejaVuSans,small,⌀8 mm,214,1004,55,17,6a56800ea115933dab15d12e362c616d8bd854c5b8aeebceeb703bdfca0d5dbf
+units-01-DejaVuSans-faint,units,DejaVuSans,faint,⌀8 mm,424,1004,123,36,1579c6cf46d5932c4b277d1e8302b8d6059da118508bf08e3e92a5f2e1bb1925
+units-02-DejaVuSans-regular,units,DejaVuSans,regular,⌀12.5,4,1054,101,36,6ef60a32afca865a73995d2c501c9a89f7fdea52ea95389f4ec32db536df00b0
+units-02-DejaVuSans-small,units,DejaVuSans,small,⌀12.5,214,1054,45,17,8cffc0efac3482ffbbce800861c583ba0eb65513580f815e1a3f34dc97d48421
+units-02-DejaVuSans-faint,units,DejaVuSans,faint,⌀12.5,424,1054,101,36,d00821ef4bb0501544b9d28a475abf110953caf8ab2237f8eb77bbd3f1695281
+units-03-DejaVuSans-regular,units,DejaVuSans,regular,⌀40,4,1104,71,36,466a49a09aab817582fee57613f1b0d43b2dff0ac33d779d7008f9683b8e9442
+units-03-DejaVuSans-small,units,DejaVuSans,small,⌀40,214,1104,32,17,0019e633950b67d55eaab20a832c7861511b67804c4ae9c8aa12ea6ea0589681
+units-03-DejaVuSans-faint,units,DejaVuSans,faint,⌀40,424,1104,71,36,7e21ffc790259f1b4085468658ad23df924112f0e831b84f9aff669cce94903e
+units-04-DejaVuSans-regular,units,DejaVuSans,regular,⌀6 H7,4,1154,105,36,b85972f8a1bf9802931c20876c23bd877b6c66f0765e02fb2bcac7b78da79c27
+units-04-DejaVuSans-small,units,DejaVuSans,small,⌀6 H7,214,1154,47,17,ce04ec90872f78eb46ef4661d7ae7f27781278834ee5196685911ffabd36e5b0
+units-04-DejaVuSans-faint,units,DejaVuSans,faint,⌀6 H7,424,1154,105,36,c45a537dcb3b84f2fa83dcb021d2f667fc9d64f78f1130e6aebacca8e79231bd
+units-05-DejaVuSans-regular,units,DejaVuSans,regular,4×⌀5,4,1204,98,36,68c7ea7a709e49ced6d37c628ce1e660d1be0adcfe35ad38f0cda925d00383d1
+units-05-DejaVuSans-small,units,DejaVuSans,small,4×⌀5,214,1204,44,17,345f925416e0d45a7ffc398a48e8bdeb4aaa4f254c0be1a68d1f514ea38f2fe0
+units-05-DejaVuSans-faint,units,DejaVuSans,faint,4×⌀5,424,1204,98,36,5bee4b1708e057bb223be6990f7f47f3db5c3d220218ec06448ff76629574a2e
+units-06-DejaVuSans-regular,units,DejaVuSans,regular,R3.5,4,1254,84,35,da3b78e648849d3a7246a003331818fc8ed656943c06a6cdc7c612dc0bf32aab
+units-06-DejaVuSans-small,units,DejaVuSans,small,R3.5,214,1254,38,16,98478938a4a2024b94fd65346f0dcf3d9ead2d9b6054ed1a220845fed28c5f8a
+units-06-DejaVuSans-faint,units,DejaVuSans,faint,R3.5,424,1254,84,35,da9c6eeed4d4644d80f6f1f851732b659f4a37765d0873084ffcc414e082de35
+units-07-DejaVuSans-regular,units,DejaVuSans,regular,M8×1.25,4,1304,157,35,cd2f1add4599ff59fc71a7e87d64f52f260c66925e5daf8b4cf3b9a4931ef0fe
+units-07-DejaVuSans-small,units,DejaVuSans,small,M8×1.25,214,1304,70,16,85f1b252984a9a36c3763a28a4d6b2b2d97bd2f2ad30da97080f30340759e8aa
+units-07-DejaVuSans-faint,units,DejaVuSans,faint,M8×1.25,424,1304,157,35,d6933f8427ef6f0509683ab4a071348ef26c19c5cd81fd1602ad6a2ba68fe32a
+units-08-DejaVuSans-regular,units,DejaVuSans,regular,0.5 mm,4,1354,134,35,fcdc1e38521ae59670e3dbe4b3a959ab353691558933972ac73ad80c222f98df
+units-08-DejaVuSans-small,units,DejaVuSans,small,0.5 mm,214,1354,60,16,8bb2735b04d1868d29e01f59cd17de27f5be7c4599a8e51bcea9b73b26b05300
+units-08-DejaVuSans-faint,units,DejaVuSans,faint,0.5 mm,424,1354,134,35,f6edbbc7efeeefbe2d94b8f01efbba2e8a72f9828575b3e5902438601c10e2b2
+units-09-DejaVuSans-regular,units,DejaVuSans,regular,25 μm,4,1404,113,42,b4b8598eefea636b6c325a5acd7000c2c5cfb45dfb050d25e5b9b454bcd9464b
+units-09-DejaVuSans-small,units,DejaVuSans,small,25 μm,214,1404,51,19,2d2f672beb585395e84a79bd4ac7e5e7b6f6ce2b9a41db42801aac22f9e42f3d
+units-09-DejaVuSans-faint,units,DejaVuSans,faint,25 μm,424,1404,113,42,534f7839e29834c903a73810f70ca2e74bb6a8f5fdff93210c3611aa18e9f8b8
+units-10-DejaVuSans-regular,units,DejaVuSans,regular,45°,4,1454,68,35,d95884b8dfd8efe64991d39d93776f4acc758a81ce035982457db05f96ef51d6
+units-10-DejaVuSans-small,units,DejaVuSans,small,45°,214,1454,31,16,f8d49347c896e6a1c243961f54ee29737b08c39fe10fa833ce61b3da8b1e593e
+units-10-DejaVuSans-faint,units,DejaVuSans,faint,45°,424,1454,68,35,868900633d2744942d39dd4569ced9e825796675f9feb22263206883478b7d59
+dimension-01-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,125,4,1504,69,35,ff16c84ef1e956e266bf3df09162faff1170aa9288374c5c3267ac18c107fa33
+dimension-01-DejaVuSansMono-small,dimension,DejaVuSansMono,small,125,214,1504,30,16,91ec9dcb2a6d533cb34d22f061af4de4c28c271d88e884477a9daf8bab6d42f9
+dimension-01-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,125,424,1504,69,35,2cf3672db11511652168d72128ce81b6cc37640e6e1468f1ea6fd6ec8b97b083
+dimension-02-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,48,4,1554,50,35,e157022700d4eead3efa11a4267d6a7a57cac728ea3eb4e551bb1188c80c3247
+dimension-02-DejaVuSansMono-small,dimension,DejaVuSansMono,small,48,214,1554,22,16,60441c1f422b53bca027a8f817dd47b1cad6369e5468307b7f641b9eeed2d787
+dimension-02-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,48,424,1554,50,35,7497b0d88a924172c5107ed41421e5d3f713f3b38a90140f8adc25317ffc79d9
+dimension-03-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,3200,4,1604,88,35,93c28b1895f4a9740a09b29efa9921b240f404755aad00084f0ca2b349de33e4
+dimension-03-DejaVuSansMono-small,dimension,DejaVuSansMono,small,3200,214,1604,38,16,2d9773961d3eab637d764862abf2253f3a01fc060280ddb8676a6a75dbe2251e
+dimension-03-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,3200,424,1604,88,35,a8f8ea5296da9ee24458ad19d102a91bcbc424272f6402fb58f0288dd4ca2a51
+dimension-04-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,16.5,4,1654,88,35,7fdae9f1544237bffcbbdf7e091a7a1b37b784c102006c12c3c2870887e14561
+dimension-04-DejaVuSansMono-small,dimension,DejaVuSansMono,small,16.5,214,1654,38,16,2caf5a473fcc1752dad8111048dbcbcf5876a64eb93277df0fb86660ef5d03d6
+dimension-04-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,16.5,424,1654,88,35,04c0c4c52d0a235da2088f88b9b60667e6002a630e72135ecbf10453656f09d3
+dimension-05-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,75.00,4,1704,107,35,1b384bc2539b11e6721062a3ced99f0330fd707dcfead6b1d9892fb8c491a547
+dimension-05-DejaVuSansMono-small,dimension,DejaVuSansMono,small,75.00,214,1704,46,16,bdf002f3b1e72eb0782a92b12f12f78f9785a315988b05ca745b459be4747993
+dimension-05-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,75.00,424,1704,107,35,78aa88f70cbb926c447b654ba44555c589ea36b11591269d9e8e2e5151f2a6e1
+dimension-06-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,0.75,4,1754,88,35,15605fa750265dc0adc91a37681cc2d9368e019d1ee728a5dec9322c18cf4492
+dimension-06-DejaVuSansMono-small,dimension,DejaVuSansMono,small,0.75,214,1754,38,16,d21d2d6c30fe6d42767c2bab0394a2edb537bf44b61be16d97b6ac7ce39d5934
+dimension-06-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,0.75,424,1754,88,35,40fb91618db494764ea13a7819734835f535b7cb786c80e6696eaf5ef043947b
+dimension-07-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,12.50,4,1804,107,35,ee3c9bb17ed5712e04f241305251097d1fee41611106f7fa1ab04af3e22367bc
+dimension-07-DejaVuSansMono-small,dimension,DejaVuSansMono,small,12.50,214,1804,46,16,da60f1f28977cc533e5bc7086773173a64c5484b9bae3fb4040fc5ea6e4fcbc4
+dimension-07-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,12.50,424,1804,107,35,2277ba058acfc1c1c06a3c435dc02777e76fb344c844650b965b2928d4efcb78
+dimension-08-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,100.2,4,1854,107,35,cc6f4968baeb92543fae4a4eb847ad91716ee550001c3f4aa0819dbf0a9f9b21
+dimension-08-DejaVuSansMono-small,dimension,DejaVuSansMono,small,100.2,214,1854,46,16,18729ac289967d80381a1059fd6653f3f0e79716deeed9d78536905d12fda049
+dimension-08-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,100.2,424,1854,107,35,b40c6a39cf97c0ea37507b5fb84410b4d991bacbf6f2336bcba77271c480cc40
+dimension-09-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,8.05,4,1904,88,35,e73d6ec3bdda32b6bb008b720546fe6357f885ecfc6de180d21df4cd0351bece
+dimension-09-DejaVuSansMono-small,dimension,DejaVuSansMono,small,8.05,214,1904,38,16,abe8dd48dc3a3001bc8741fbd7a97d7825a1034a8f7f1dcc9887ce53939ee187
+dimension-09-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,8.05,424,1904,88,35,bbbbfa1557a073fb7f5d4a2ed7cde65ed512ca9cd1dfdff38c52883c03720491
+dimension-10-DejaVuSansMono-regular,dimension,DejaVuSansMono,regular,2.500,4,1954,107,35,deb39db8dd723b69f89c32348978872240b068c139d5f7e8df638cc8e0cbe024
+dimension-10-DejaVuSansMono-small,dimension,DejaVuSansMono,small,2.500,214,1954,46,16,3b6d19f1b1ce01bd9f2170b7663b6c519ce5a79ef41a0d0c5ecfcf7c5224ed54
+dimension-10-DejaVuSansMono-faint,dimension,DejaVuSansMono,faint,2.500,424,1954,107,35,3c381f7e1de2137b04b5439b82862793bdfdf1868db7ee815831571f1370017b
+tolerance-01-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,±0.05,4,2004,107,35,0f98b380579fb74a8ffccb43be464e5a85c21642811652778fdce6253af91cdf
+tolerance-01-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,±0.05,214,2004,46,16,08fdc6c71a27001549a48ad9a95a1f0fc5cfc92c56cf884397e790a979a148f5
+tolerance-01-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,±0.05,424,2004,107,35,cf6de902e2267691b11ab7426a84228a284d61ffb440e818a2651a6b9bb4e0ba
+tolerance-02-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,±0.1,4,2054,88,35,3f32b5dcddf373c0044ee8186c5ba3cec2216b4c8b49f4f469beab07931c0c20
+tolerance-02-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,±0.1,214,2054,38,16,1b3b4b5b411fb7947b03f272b9992b9288d6a0b22497bc2b6a23810119337f1c
+tolerance-02-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,±0.1,424,2054,88,35,9f3232f3a4dbd210d052b6cd5c39b2f3ec87686ef1bbd2dbfaac5078f1f5f9c7
+tolerance-03-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,±0.005,4,2104,126,35,3f76f0e4c0e1aa6d973f021e617eea5dbc3ed33fa86174d5d468dca1fdbb1710
+tolerance-03-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,±0.005,214,2104,54,16,53c9b2f99e12af61c38ebe2ba3efab184c068555199e0bdce2b2e884df5fbbd4
+tolerance-03-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,±0.005,424,2104,126,35,ac5b0ae3f675640197081a0bec664ece89c907cc8936fe29ccbe9b2b1d6e07c9
+tolerance-04-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,25±0.2,4,2154,126,35,64d5dc30d002d991d4dcd9f87258a562f4f37238a5020165c595092b2e02c86d
+tolerance-04-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,25±0.2,214,2154,54,16,ea9e787c1f94b7e3899269aa507f7859f69431ba4a2dcd056ed0d2fb02f708a1
+tolerance-04-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,25±0.2,424,2154,126,35,0524bd4df5144a153914b9e94cfad2d14b4f3a1175e221edd1c167e8ac328de9
+tolerance-05-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,8.0±0.1,4,2204,145,35,63c31d68ac3bd96c9ea31a68b074a9b6592653930d2811ec9c06f9d953fe5e0e
+tolerance-05-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,8.0±0.1,214,2204,62,16,6a06b3d023678b9b7728c145739a991a01a2bfd4ab877f052ef19f7626804855
+tolerance-05-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,8.0±0.1,424,2204,145,35,975fb319da12ef0f9915ca1c80bbecd448bd7db9df10dd82e3f5c56dc1f3c02a
+tolerance-06-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,50.00±0.02,4,2254,202,35,b1de3838936eed7dd43d86df6ffd93574392eec7884c0477ce1a05237bccde5c
+tolerance-06-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,50.00±0.02,214,2254,86,16,85bf9f564ba6cf4b89567eb6bb8c3ebb25eb9c2f1c2e9974f424fd98474cc8e9
+tolerance-06-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,50.00±0.02,424,2254,202,35,d01d99af5913723bb7f16aab9039123634ea055132e85475c8892c4a7f0d430b
+tolerance-07-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,+0.10,4,2304,107,35,525a690b3766082125bb953df41cab54d11212317e368990656676dc725b3c14
+tolerance-07-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,+0.10,214,2304,46,16,96d13e9d03b03cf4246d7dcb61c8a66cd420dfd28eb4b0287a5b9c27ff3c51af
+tolerance-07-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,+0.10,424,2304,107,35,6dd2ac347b4b51c11ab74e24aff0c95a86940d6578d51829d198ca298588b575
+tolerance-08-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,−0.08,4,2354,107,35,6d89e73177d8188b88c13a32104cfa9c38d5316a21489261727ecd61dbfb4229
+tolerance-08-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,−0.08,214,2354,46,16,71be3062f4e56df38b8c50862b8a03f020037a9e8237020ebeb484bea59b5cb6
+tolerance-08-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,−0.08,424,2354,107,35,74ac74e2f9ae783c8579087dc28163ba784ee43647ca7fd217514327eabebc7e
+tolerance-09-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,90°±1°,4,2404,126,35,d67ff15a98c77870de7036284d1d043f1a5ff0e184093e6e18a9c24d674d50b2
+tolerance-09-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,90°±1°,214,2404,54,16,ce0c36ea538f7c17250949183663ed2a3b0f284c1f5f547584fcb82edacb12dd
+tolerance-09-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,90°±1°,424,2404,126,35,d733db4e7566ec255fe1de6b4c37f5f310a5892de680c3f5ae9f7fa7740675c4
+tolerance-10-DejaVuSansMono-regular,tolerance,DejaVuSansMono,regular,12±0.5,4,2454,126,35,7794942ca404019ea33c46c33958d8e21174e4036775525d74ad846a5b59f770
+tolerance-10-DejaVuSansMono-small,tolerance,DejaVuSansMono,small,12±0.5,214,2454,54,16,cca58dbe6d8edbea5c5739a499c24377d7ac5424b0e4b784ed6f50f2870aa2b1
+tolerance-10-DejaVuSansMono-faint,tolerance,DejaVuSansMono,faint,12±0.5,424,2454,126,35,a26f20f67628d62cb08719d8fa77ef6ac1cf8a8537767bd35ac852dc2b4017cb
+units-01-DejaVuSansMono-regular,units,DejaVuSansMono,regular,⌀8 mm,4,2504,107,35,45bb7b7621a02c40243da54ee6611a26448c5158f8e323dbba5f020b843110eb
+units-01-DejaVuSansMono-small,units,DejaVuSansMono,small,⌀8 mm,214,2504,46,16,bff1a823eca6416e841a0d5aedcf810c80f0c3a1fe72c93dcbc8aa6048e8d9fc
+units-01-DejaVuSansMono-faint,units,DejaVuSansMono,faint,⌀8 mm,424,2504,107,35,ea6a54d91bace909340ee458b51079032fe1f03daf523d6d20e0d61dd314d375
+units-02-DejaVuSansMono-regular,units,DejaVuSansMono,regular,⌀12.5,4,2554,107,35,86bb7f64c5d79b03220eaec5f20a3c563902c55cb55b2810aef698f48989b82e
+units-02-DejaVuSansMono-small,units,DejaVuSansMono,small,⌀12.5,214,2554,46,16,fe441b538c939a6208380adae979ca08fce1575002b0c70f6aaf3a51df5919c9
+units-02-DejaVuSansMono-faint,units,DejaVuSansMono,faint,⌀12.5,424,2554,107,35,f8909fdd241080bf13fc55cd7371c7591eab33fb26df7bdb074c6566abcdbf89
+units-03-DejaVuSansMono-regular,units,DejaVuSansMono,regular,⌀40,4,2604,69,35,0a5ba2de71827a9badfad7759385030203c0cfe625c600b58f52a693ac092360
+units-03-DejaVuSansMono-small,units,DejaVuSansMono,small,⌀40,214,2604,30,16,5cb46b2ad6a62763899e28257cb5f29bdb07491e6df77b246c8ac6191504b821
+units-03-DejaVuSansMono-faint,units,DejaVuSansMono,faint,⌀40,424,2604,69,35,c33524515fc9d5f60706a68849af858208a8919f71414d8dcb8a49efd3c6be9c
+units-04-DejaVuSansMono-regular,units,DejaVuSansMono,regular,⌀6 H7,4,2654,107,35,00919066252f9b9d767b1f55f459aa7ea1fbf2e1afa944815b3f560f1ec38c63
+units-04-DejaVuSansMono-small,units,DejaVuSansMono,small,⌀6 H7,214,2654,46,16,881c58af062eea8d5ef49463ebe3f27939dc6f7c0879f34a2e5ceb6d5dc47e74
+units-04-DejaVuSansMono-faint,units,DejaVuSansMono,faint,⌀6 H7,424,2654,107,35,d51c655cc12b3e0f8aad349b0d9d80f0b443697bd2b37542a88643cd28277ede
+units-05-DejaVuSansMono-regular,units,DejaVuSansMono,regular,4×⌀5,4,2704,88,35,a6a229039a2a5938c9bde74423ace1b5d324a597851e7e09c61dda8d198b8c24
+units-05-DejaVuSansMono-small,units,DejaVuSansMono,small,4×⌀5,214,2704,38,16,5a60e9cb0c428528db867b2f26462f987f53ca02ea389e137c6d1e939ccf6c3d
+units-05-DejaVuSansMono-faint,units,DejaVuSansMono,faint,4×⌀5,424,2704,88,35,7915902102a8f216fd19f55044a364b9643f3e8fc9a2fa05654b8a0dd3a63a2e
+units-06-DejaVuSansMono-regular,units,DejaVuSansMono,regular,R3.5,4,2754,88,35,703dab4fc4525f88bdbafd9a0ba4aebfa76f12fe4ae83de58205694589b295db
+units-06-DejaVuSansMono-small,units,DejaVuSansMono,small,R3.5,214,2754,38,16,cfec872812c0b5b3b57a15e4d6fe206cf783797e0d46910f97207fe02bc72a13
+units-06-DejaVuSansMono-faint,units,DejaVuSansMono,faint,R3.5,424,2754,88,35,7b0dc8c1ed4dc80e4f473a2941c2f7ef1f555196d127d274546d72e8618c3f4d
+units-07-DejaVuSansMono-regular,units,DejaVuSansMono,regular,M8×1.25,4,2804,145,35,65fbc1b64e119867b21d33e83a6db61fe8868f95678032f3a0318e0c4edfdf5c
+units-07-DejaVuSansMono-small,units,DejaVuSansMono,small,M8×1.25,214,2804,62,16,5a3f708b491839b86eca0c524990dd652d956b69b37cf036c740618136f73363
+units-07-DejaVuSansMono-faint,units,DejaVuSansMono,faint,M8×1.25,424,2804,145,35,8e5e52f36c0d1462831a4e27080985a1a19816f58e1193d15ab75f432e58b592
+units-08-DejaVuSansMono-regular,units,DejaVuSansMono,regular,0.5 mm,4,2854,126,35,b173cea2b33c000b9d71375f7899c5c7ebc019ba7ec1a789e89883afe4c41465
+units-08-DejaVuSansMono-small,units,DejaVuSansMono,small,0.5 mm,214,2854,54,16,e9087177489585e79318c07df7814338d90da635f3b3df6289f13c61bb12be3c
+units-08-DejaVuSansMono-faint,units,DejaVuSansMono,faint,0.5 mm,424,2854,126,35,8379ac941c45120c1f2a51555955238eb5fae6acdca804063ccbd2860382596b
+units-09-DejaVuSansMono-regular,units,DejaVuSansMono,regular,25 μm,4,2904,107,42,aaaea88cf144facd16a7aa9a547ae7c5414f2e9f9d74f37b1e3532d9aaf1a439
+units-09-DejaVuSansMono-small,units,DejaVuSansMono,small,25 μm,214,2904,46,19,995d210c34942c1a6b6b20b18b33aa5c38a1155ae0e8b40a7a9519610f54a078
+units-09-DejaVuSansMono-faint,units,DejaVuSansMono,faint,25 μm,424,2904,107,42,46f304a7fa2761b34f5635c3abf13ec5feac529b25182105ff0d556bfd73bbd7
+units-10-DejaVuSansMono-regular,units,DejaVuSansMono,regular,45°,4,2954,69,35,d8789fdd5ae7d33aa5de998c926b4d417f947f74843d3b162124af19c0a32cdc
+units-10-DejaVuSansMono-small,units,DejaVuSansMono,small,45°,214,2954,30,16,cc773b157137984dac01b4965939af29581e0a9a0ea10ea736f2855c2cb4af02
+units-10-DejaVuSansMono-faint,units,DejaVuSansMono,faint,45°,424,2954,69,35,25fb0e989113a673dca691ec3c52350cc36cee7ca1c1a29842e3f217892f58f0
