@@ -1,0 +1,23 @@
+{
+  "python": "3.12.3",
+  "system": "Linux",
+  "arch": "x86_64",
+  "packages": {
+    "torch": "2.8.0+cpu",
+    "transformers": "5.27.1",
+    "rapidocr": "3.10.1",
+    "onnxruntime": "1.32.0",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "opencv-python-headless": "5.1.0.95",
+    "safetensors": "0.8.0"
+  },
+  "openocr_revision": "e315659c76f611c02b1062e11cc95d4d71aab605",
+  "threads": 1,
+  "warmups_per_engine": 10,
+  "batch_size": 1,
+  "repeats": 3,
+  "shuffle_seed": 805,
+  "flush_denormal": true,
+  "pp_weights": "subnormal initializers zeroed"
+}

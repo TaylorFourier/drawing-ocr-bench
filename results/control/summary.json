@@ -1,0 +1,219 @@
+{
+  "all": {
+    "openocr": {
+      "n": 180,
+      "exact": 144,
+      "ignore_whitespace": 144,
+      "edits": 36,
+      "characters": 888,
+      "cer_pct": 4.054,
+      "median_ms": 66.96
+    },
+    "rapidocr": {
+      "n": 180,
+      "exact": 143,
+      "ignore_whitespace": 143,
+      "edits": 37,
+      "characters": 888,
+      "cer_pct": 4.167,
+      "median_ms": 88.147
+    }
+  },
+  "dimension": {
+    "openocr": {
+      "n": 60,
+      "exact": 60,
+      "ignore_whitespace": 60,
+      "edits": 0,
+      "characters": 246,
+      "cer_pct": 0.0,
+      "median_ms": 67.154
+    },
+    "rapidocr": {
+      "n": 60,
+      "exact": 60,
+      "ignore_whitespace": 60,
+      "edits": 0,
+      "characters": 246,
+      "cer_pct": 0.0,
+      "median_ms": 88.109
+    }
+  },
+  "tolerance": {
+    "openocr": {
+      "n": 60,
+      "exact": 54,
+      "ignore_whitespace": 54,
+      "edits": 6,
+      "characters": 360,
+      "cer_pct": 1.667,
+      "median_ms": 66.369
+    },
+    "rapidocr": {
+      "n": 60,
+      "exact": 54,
+      "ignore_whitespace": 54,
+      "edits": 6,
+      "characters": 360,
+      "cer_pct": 1.667,
+      "median_ms": 88.105
+    }
+  },
+  "units": {
+    "openocr": {
+      "n": 60,
+      "exact": 30,
+      "ignore_whitespace": 30,
+      "edits": 30,
+      "characters": 282,
+      "cer_pct": 10.638,
+      "median_ms": 67.032
+    },
+    "rapidocr": {
+      "n": 60,
+      "exact": 29,
+      "ignore_whitespace": 29,
+      "edits": 31,
+      "characters": 282,
+      "cer_pct": 10.993,
+      "median_ms": 88.318
+    }
+  },
+  "faint": {
+    "openocr": {
+      "n": 60,
+      "exact": 48,
+      "ignore_whitespace": 48,
+      "edits": 12,
+      "characters": 296,
+      "cer_pct": 4.054,
+      "median_ms": 66.839
+    },
+    "rapidocr": {
+      "n": 60,
+      "exact": 48,
+      "ignore_whitespace": 48,
+      "edits": 12,
+      "characters": 296,
+      "cer_pct": 4.054,
+      "median_ms": 88.202
+    }
+  },
+  "regular": {
+    "openocr": {
+      "n": 60,
+      "exact": 48,
+      "ignore_whitespace": 48,
+      "edits": 12,
+      "characters": 296,
+      "cer_pct": 4.054,
+      "median_ms": 66.655
+    },
+    "rapidocr": {
+      "n": 60,
+      "exact": 48,
+      "ignore_whitespace": 48,
+      "edits": 12,
+      "characters": 296,
+      "cer_pct": 4.054,
+      "median_ms": 87.948
+    }
+  },
+  "small": {
+    "openocr": {
+      "n": 60,
+      "exact": 48,
+      "ignore_whitespace": 48,
+      "edits": 12,
+      "characters": 296,
+      "cer_pct": 4.054,
+      "median_ms": 67.275
+    },
+    "rapidocr": {
+      "n": 60,
+      "exact": 47,
+      "ignore_whitespace": 47,
+      "edits": 13,
+      "characters": 296,
+      "cer_pct": 4.392,
+      "median_ms": 88.348
+    }
+  },
+  "DejaVuSans": {
+    "openocr": {
+      "n": 90,
+      "exact": 72,
+      "ignore_whitespace": 72,
+      "edits": 18,
+      "characters": 444,
+      "cer_pct": 4.054,
+      "median_ms": 66.949
+    },
+    "rapidocr": {
+      "n": 90,
+      "exact": 72,
+      "ignore_whitespace": 72,
+      "edits": 18,
+      "characters": 444,
+      "cer_pct": 4.054,
+      "median_ms": 88.15
+    }
+  },
+  "DejaVuSansMono": {
+    "openocr": {
+      "n": 90,
+      "exact": 72,
+      "ignore_whitespace": 72,
+      "edits": 18,
+      "characters": 444,
+      "cer_pct": 4.054,
+      "median_ms": 66.971
+    },
+    "rapidocr": {
+      "n": 90,
+      "exact": 71,
+      "ignore_whitespace": 71,
+      "edits": 19,
+      "characters": 444,
+      "cer_pct": 4.279,
+      "median_ms": 88.14
+    }
+  },
+  "symbols": {
+    "⌀": {
+      "n": 30,
+      "openocr": 0,
+      "rapidocr": 0
+    },
+    "±": {
+      "n": 48,
+      "openocr": 48,
+      "rapidocr": 48
+    },
+    ".": {
+      "n": 120,
+      "openocr": 120,
+      "rapidocr": 120
+    },
+    "×": {
+      "n": 12,
+      "openocr": 12,
+      "rapidocr": 12
+    },
+    "°": {
+      "n": 12,
+      "openocr": 12,
+      "rapidocr": 12
+    },
+    "μ": {
+      "n": 6,
+      "openocr": 6,
+      "rapidocr": 5
+    },
+    "−": {
+      "n": 6,
+      "openocr": 0,
+      "rapidocr": 0
+    }
+  }
+}
